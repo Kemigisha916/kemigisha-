@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>my web page</title>
+    </head>
+    <body>
+        <h1>group get together</h1>
+        <p>me and my friends decided to have a reunion after a decade without seeing each other </p>
+    </body>
+</html>
